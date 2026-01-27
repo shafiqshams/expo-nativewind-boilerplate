@@ -119,3 +119,25 @@ yarn reinstall    # Clean project and reinstall dependencies
 yarn reset        # Deep clean caches and reinstall dependencies
 yarn start:clean  # Start Expo with a clean cache
 ```
+---
+
+### 🤔 Why this boilerplate?
+
+Setting up **Expo + NativeWind** from scratch is doable — but in practice it often:
+
+- Takes more time than expected
+- Breaks due to version or config mismatches
+- Produces unclear or confusing error messages
+- Repeats the same setup work for every new project
+
+**This boilerplate is meant to remove that overhead and give you a ready-to-use starting point in minutes.**
+
+---
+
+### ⭐ Final Note
+
+If this boilerplate saved you time, consider starring the repo⭐
+
+It helps other developers find it too.
+
+**Happy coding! 🚀**
