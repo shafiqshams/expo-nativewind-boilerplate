@@ -1,0 +1,89 @@
+![Expo](https://img.shields.io/badge/Expo-000000?style=flat&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![NativeWind](https://img.shields.io/badge/NativeWind-Tailwind%20for%20React%20Native-38BDF8)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+
+# Expo NativeWind Boilerplate
+
+A ready-to-use **React Native Expo + NativeWind (Tailwind CSS)** boilerplate — so you can skip the painful setup and start building immediately.
+
+Setting up NativeWind correctly in an Expo project can be frustrating:
+- Babel config
+- Tailwind config
+- Metro issues
+- Expo + NativeWind compatibility warnings
+- Cache problems
+- Repeated trial & error
+
+This boilerplate solves all of that once and for all.
+
+---
+
+## 🚀 What’s Included
+
+- ✅ Expo (TypeScript)
+- ✅ NativeWind (Tailwind CSS) fully configured
+- ✅ Metro + Babel setup done
+- ✅ Minimal starting structure (easy to extend as your app grows)
+- ✅ Rename script (auto-updates app name & slug)
+- ✅ Clean cache behavior (reset scripts)
+- ✅ Ready to run on **Expo Go**, Android, and iOS
+- ✅ Zero manual NativeWind setup
+- ✅ Works immediately with Expo Go
+
+You clone → install → run.  
+That’s it.
+
+---
+
+## 📦 Requirements
+
+- Node.js (LTS recommended)
+- Yarn (recommended)
+- Expo Go app (for running on a real device) or use Android Studio or Xcode. 
+- **Expo CLI is used via `npx` / `yarn` and does not need to be installed globally.**
+---
+
+## 🧪 Quick Start (Recommended)
+
+Use **degit** to download the boilerplate **without git history**:
+
+```bash
+npx degit shafiqshams/expo-nativewind-boilerplate my-app
+cd my-app
+yarn setup or yarn install
+```
+
+#### What happens during yarn setup?
+- Installs dependencies
+- Automatically renames:
+  - package.json
+  - Expo app name
+  - Expo slug
+- Uses the folder name (my-app) as the base
+- No manual changes needed.
+
+#### Why degit?
+It:
+- copies files only
+- removes all Git metadata
+- gives a **clean starting point**
+- avoids inheriting commit history.
+
+**Because there is no Git initialised, you must:**
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+```
+**This project becomes yours with a clean Git history, ready for development.**
+
+---
+
+## 🏃 Running the App
+```bash
+yarn start      # Expo Go
+yarn android    # Android emulator
+yarn ios        # iOS simulator (macOS)
+```
