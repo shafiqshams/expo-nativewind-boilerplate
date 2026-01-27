@@ -45,7 +45,7 @@ That’s it.
 - **Expo CLI is used via `npx` / `yarn` and does not need to be installed globally.**
 ---
 
-## 🧪 Quick Start (Recommended)
+## 🧪 Quick Start (Recommended Workflow)
 
 Use **degit** to download the boilerplate **without git history**:
 
@@ -54,6 +54,8 @@ npx degit shafiqshams/expo-nativewind-boilerplate my-app
 cd my-app
 yarn setup or yarn install
 ```
+That’s it.
+Your app is installed, renamed, and running 🚀
 
 #### What happens during yarn setup?
 - Installs dependencies
@@ -103,4 +105,17 @@ export default function App() {
     </View>
   );
 }
+```
+---
+
+### 🛠 Scripts
+```
+yarn setup        # Install dependencies, auto-rename app, and start Expo
+yarn start        # Start the Expo development server
+yarn android      # Run the app on Android emulator/device
+yarn ios          # Run the app on iOS simulator (macOS only)
+yarn clean        # Remove node_modules and Expo cache folders
+yarn reinstall    # Clean project and reinstall dependencies
+yarn reset        # Deep clean caches and reinstall dependencies
+yarn start:clean  # Start Expo with a clean cache
 ```
