@@ -8,6 +8,15 @@
 
 A ready-to-use **React Native Expo + NativeWind (Tailwind CSS)** boilerplate — so you can skip the painful setup and start building immediately.
 
+---
+
+## 📱 Preview
+<!-- PLACEHOLDER FOR SCREENSHOT -->
+<!-- ![Home Screen Preview](assets/screenshot.png) -->
+<img width="250" alt="App Home Screen Preview" src="https://github.com/user-attachments/assets/e5cc3a0f-b0a7-41c9-ab54-7bb0054a903a" />
+
+
+
 Setting up NativeWind correctly in an Expo project can be frustrating:
 - Babel config
 - Tailwind config
@@ -22,10 +31,11 @@ This boilerplate solves all of that once and for all.
 
 ## 🚀 What’s Included
 
-- ✅ Expo (TypeScript)
-- ✅ NativeWind (Tailwind CSS) fully configured
+- ✅ Expo SDK 54 (TypeScript)
+- ✅ Expo Router v6 (File-based Routing)
+- ✅ NativeWind v4 (Tailwind CSS) fully configured
 - ✅ Metro + Babel setup done
-- ✅ Minimal starting structure (easy to extend as your app grows)
+- ✅ Elegant layout structure (`app/_layout.tsx` & `app/index.tsx`)
 - ✅ Rename script (auto-updates app name & slug)
 - ✅ Clean cache behavior (reset scripts)
 - ✅ Ready to run on **Expo Go**, Android, and iOS
@@ -47,7 +57,7 @@ That’s it.
 
 ## 🧪 Quick Start (Recommended Workflow)
 
-Use **degit** to download the boilerplate **without git history**:
+Use **degit** to download the boilerplate **without git history** and replace **app-name** with your project name:
 
 ```bash
 npx degit shafiqshams/expo-nativewind-boilerplate my-app
@@ -91,16 +101,32 @@ yarn ios        # iOS simulator (macOS)
 ```
 ---
 
-## 🎨 NativeWind Usage Example
+## 🎨 NativeWind & Expo Router Usage Example
 
+### Root Layout (`app/_layout.tsx`)
 ```tsx
-// App.tsx
-import { View, Text } from "react-native";
-export default function App() {
+import { Stack } from "expo-router";
+import "../global.css";
+
+export default function RootLayout() {
   return (
-    <View className="flex-1 items-center justify-center bg-black">
+    <Stack>
+      <Stack.Screen name="index" options={{ headerShown: false }} />
+    </Stack>
+  );
+}
+```
+
+### Home Screen (`app/index.tsx`)
+```tsx
+import React from "react";
+import { View, Text } from "react-native";
+
+export default function HomeScreen() {
+  return (
+    <View className="flex-1 items-center justify-center bg-indigo-600">
       <Text className="text-white text-xl font-bold">
-        NativeWind is working 🚀
+        NativeWind & Expo Router are working 🚀
       </Text>
     </View>
   );
