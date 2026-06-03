@@ -7,13 +7,12 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "setup": "yarn && yarn rename && yarn start",
-    "clean": "rm -rf node_modules .expo .expo-shared",
+    "setup": "yarn install && yarn rename && yarn start",
+    "reset": "yarn run clean && rm -f yarn.lock && yarn install",
+    "rename": "node scripts/rename.js",
+    "clean": "rm -rf node_modules .expo .expo-shared && yarn cache clean",
     "start:clean": "rm -rf .expo .expo-shared && npx expo start -c",
-    "reinstall": "yarn run clean && yarn install",
-    "reset": "yarn run clean && yarn cache clean && yarn install",
-    "postinstall": "node scripts/patch-safe-area.js && yarn rename",
-    "rename": "node scripts/rename.js"
+    "expo:fix": "expo install --fix"
   },
   "dependencies": {
     "expo": "^54.0.32",
