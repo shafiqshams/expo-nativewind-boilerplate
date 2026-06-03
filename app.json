@@ -2,7 +2,12 @@
   "expo": {
     "name": "Expo Nativewind Boilerplate",
     "slug": "expo-nativewind-boilerplate",
+    "scheme": "expo-nativewind-boilerplate",
     "version": "1.0.0",
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -26,9 +31,6 @@
     "web": {
       "favicon": "./assets/favicon.png",
       "bundler": "metro"
-    },
-    "plugins": [
-      "expo-font"
-    ]
+    }
   }
 }
